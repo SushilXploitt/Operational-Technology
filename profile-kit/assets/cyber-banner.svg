@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-label="Cybersecurity banner">
+  <rect width="1600" height="500" fill="#07111c"/>
+  <g stroke="#1ee36b" stroke-width="2" opacity="0.45">
+    <path d="M0 90H340L390 140H710L760 90H1600" fill="none"/>
+    <path d="M0 410H260L310 360H620L670 410H1600" fill="none"/>
+    <path d="M120 0V110M240 0V65M1380 0V110M1500 0V65"/>
+  </g>
+  <g fill="#ff3b30" opacity="0.9">
+    <circle cx="115" cy="90" r="5"/><circle cx="1485" cy="410" r="5"/><circle cx="1320" cy="90" r="4"/>
+  </g>
+  <text x="90" y="115" fill="#1ee36b" font-family="monospace" font-size="24">&gt; SECURING INDUSTRIAL FUTURES</text>
+  <text x="90" y="155" fill="#9fb3c8" font-family="monospace" font-size="18">PROTECT WHAT POWERS THE WORLD</text>
+  <text x="800" y="245" text-anchor="middle" fill="#e7edf5" font-family="monospace" font-size="58" font-weight="700">THINK LIKE AN ADVERSARY</text>
+  <text x="800" y="320" text-anchor="middle" fill="#ff4a42" font-family="monospace" font-size="58" font-weight="700">DEFEND LIKE AN ARCHITECT</text>
+  <text x="800" y="380" text-anchor="middle" fill="#1ee36b" font-family="monospace" font-size="22">OT SECURITY • SECURITY ARCHITECTURE • ADVERSARY EMULATION</text>
+  <rect x="1170" y="90" width="330" height="285" rx="12" fill="none" stroke="#1ee36b" stroke-width="2"/>
+  <text x="1205" y="140" fill="#1ee36b" font-family="monospace" font-size="18">SYSTEM_OVERVIEW</text>
+  <text x="1205" y="185" fill="#d7e0ea" font-family="monospace" font-size="17">ROLE: OT SECURITY ARCHITECT</text>
+  <text x="1205" y="220" fill="#d7e0ea" font-family="monospace" font-size="17">MODE: ARCHITECT • STRATEGIST</text>
+  <text x="1205" y="255" fill="#d7e0ea" font-family="monospace" font-size="17">STATUS: BUILDING RESILIENCE</text>
+  <text x="1205" y="325" fill="#ff4a42" font-family="monospace" font-size="16">[■■■■■■■■■■■■■■■■■■■■]</text>
+</svg>
