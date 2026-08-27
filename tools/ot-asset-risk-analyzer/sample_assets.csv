@@ -1,0 +1,5 @@
+asset_name,asset_type,purdue_level,criticality,exposure,lifecycle_risk
+PLC-01,PLC,1,5,2,4
+HMI-01,HMI,2,4,3,3
+ENG-WS-01,Engineering Workstation,2,5,4,4
+HIST-01,Historian,3,3,2,2
