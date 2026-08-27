@@ -1,0 +1,4 @@
+timestamp,source_asset,source_zone,destination_asset,destination_zone,protocol,port,bytes
+2026-08-27T09:00:00,ENG-WS-01,Level 2,PLC-01,Level 1,Modbus-TCP,502,2400
+2026-08-27T09:01:00,HIST-01,Level 3,HMI-01,Level 2,HTTPS,443,1800
+2026-08-27T09:02:00,REMOTE-JUMP,DMZ,ENG-WS-01,Level 2,RDP,3389,4200
