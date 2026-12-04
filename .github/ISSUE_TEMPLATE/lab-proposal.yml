@@ -1,0 +1,38 @@
+name: Propose a defensive lab
+description: Suggest a safe, offline OT/ICS cybersecurity learning lab
+title: "[LAB PROPOSAL] "
+labels: ["lab proposal", "needs review"]
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Learning objective
+      description: What should learners understand or demonstrate?
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Difficulty
+      options:
+        - Beginner
+        - Intermediate
+        - Advanced
+    validations:
+      required: true
+  - type: textarea
+    id: dataset
+    attributes:
+      label: Dataset and provenance
+      description: Describe synthetic or authorized data, license and sanitization.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: This proposal does not require interaction with live OT systems.
+          required: true
+        - label: No credentials, customer data or confidential facility information are included.
+          required: true
