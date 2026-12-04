@@ -1,0 +1,37 @@
+name: Propose a dataset
+description: Submit a synthetic or appropriately licensed dataset for review
+title: "[DATASET] "
+labels: ["dataset", "needs review"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Dataset title
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License and redistribution permission
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Provenance and sanitization
+      description: Explain origin, authorization, sanitization and limitations.
+    validations:
+      required: true
+  - type: input
+    id: checksum
+    attributes:
+      label: SHA-256 checksum
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: The file contains no production-sensitive data, credentials or personal information.
+          required: true
+        - label: I have the right to redistribute this dataset.
+          required: true
