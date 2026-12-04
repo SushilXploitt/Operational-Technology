@@ -19,6 +19,16 @@ OT CyberLab is an open-source community initiative for industrial cybersecurity 
 | Risk & governance | Asset criticality, exposure review, IEC 62443-aligned concepts and assessment workflows |
 | Community | Contribution guides, issue templates and research collaboration |
 
+## Existing OT analytics toolkit
+
+The repository's original defensive analytics workstreams remain part of the project:
+- OT Asset Risk Analyzer
+- OT Security Maturity Analyzer
+- Purdue Architecture Validator
+- Executive Risk Dashboard
+
+These are intended for offline analysis of approved inputs and decision support. Review each tool's implementation and documentation before use; do not treat illustrative scores as operational risk determinations.
+
 ## Start here
 
 1. Read [the safety and lab rules](docs/SAFETY.md).
@@ -44,11 +54,11 @@ OT CyberLab is an open-source community initiative for industrial cybersecurity 
 ## Repository map
 
 - `docs/` — learning guides, safety, protocols and methodology
-- `labs/` — lab briefs, datasets requirements, tasks and answer guides
+- `labs/` — lab briefs, tasks and answer guides
 - `challenges/` — bite-sized analyst challenges and progression catalogue
 - `datasets/` — dataset index, manifest schema and sample metadata
 - `detection-rules/` — defensive detection concepts and examples
-- `tools/` — offline helper utilities
+- `tools/` — offline helper utilities and tool guidance
 - `website/` — public-facing community landing page
 - `.github/` — issue templates and contribution workflows
 
